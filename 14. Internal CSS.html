@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Internal CSS Example</title>
+  <style>
+    .main {
+      width: 200px;
+      height: auto;
+      background-color: azure;
+      padding: 10px;
+      margin: 10px;
+    }
+
+    #parent-id .row1 {
+      width: 100%;
+      height: 50px;
+      background-color: blanchedalmond;
+      margin-bottom: 5px;
+    }
+
+    #parent-id .row2 {
+      width: 100%;
+      height: 50px;
+      background-color: rebeccapurple;
+      color: white;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="main" id="parent-id">
+    <div class="row1">
+      <div>Home</div>
+      <div>Contact</div>
+    </div>
+
+    <div class="row2">
+      <div>Support</div>
+      <div>Gallery</div>
+    </div>
+  </div>
+</body>
+</html>
